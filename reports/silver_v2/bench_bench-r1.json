@@ -1,0 +1,203 @@
+{
+ "manifest_objects": 37,
+ "compute": "serverless jobs, performance_target STANDARD, env v3",
+ "order": [
+  "v1_cold",
+  "v2_full_cold",
+  "v2_common_cold",
+  "v2_full_incremental_noop",
+  "v1_cold_repeat",
+  "v2_full_cold_repeat"
+ ],
+ "runs": {
+  "v1_cold": {
+   "path": "v1",
+   "new_tiles": 36,
+   "new_spectra": 36864,
+   "new_quarantine": 1,
+   "timings": {
+    "ddl_s": 3.862,
+    "parse_stage_write_s": 16.618,
+    "merge_s": 9.078,
+    "total_s": 29.558
+   },
+   "spectra_per_s": 1247.2,
+   "wall_s": 29.56,
+   "validated_spectra": 36864,
+   "unique_ids": 36864,
+   "validated_spectra_per_s": 1247.2
+  },
+  "v2_full_cold": {
+   "run_id": "856185db-ed9e-43ac-8481-714459e3f106",
+   "label": "bench",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/_bench/bench-r1/v2_full",
+   "manifest_objects": 37,
+   "found": 37,
+   "missing_from_source": [],
+   "to_process": 37,
+   "unchanged_skipped": 0,
+   "config_id": "8c9f04ddccb79a8f",
+   "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+   "staged": {
+    "pixel": 36864,
+    "tile": 36,
+    "quarantine": 1
+   },
+   "status": "SUCCESS",
+   "decoded_objects": 37,
+   "new_spectra": 36864,
+   "quarantined": 1,
+   "timings": {
+    "discover_s": 3.769,
+    "diff_s": 0.46,
+    "decode_qc_stage_write_s": 16.317,
+    "stage_count_s": 1.393,
+    "write_spectra_s": 4.416,
+    "write_pixel_tables_s": 7.722,
+    "write_tile_tables_s": 9.739,
+    "sample_outliers_s": 2.863,
+    "total_s": 47.926
+   },
+   "spectra_per_s": 769.2,
+   "affected_samples": [
+    "261008_RN0706-5_Rep1",
+    "261009_RN0706-11_Rep1"
+   ],
+   "wall_s": 49.7,
+   "validated_spectra": 36864,
+   "unique_ids": 36864,
+   "validated_spectra_per_s": 741.7
+  },
+  "v2_common_cold": {
+   "run_id": "3414c4d0-924b-486d-8b94-43875a772420",
+   "label": "bench",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/_bench/bench-r1/v2_common",
+   "manifest_objects": 37,
+   "found": 37,
+   "missing_from_source": [],
+   "to_process": 37,
+   "unchanged_skipped": 0,
+   "config_id": "74539c9cf65a9f49",
+   "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+   "staged": {
+    "tile": 36,
+    "pixel": 36864,
+    "quarantine": 1
+   },
+   "status": "SUCCESS",
+   "decoded_objects": 37,
+   "new_spectra": 36864,
+   "quarantined": 1,
+   "timings": {
+    "discover_s": 3.602,
+    "diff_s": 0.289,
+    "decode_qc_stage_write_s": 8.203,
+    "stage_count_s": 2.229,
+    "write_spectra_s": 4.057,
+    "write_pixel_tables_s": 0.0,
+    "write_tile_tables_s": 6.829,
+    "sample_outliers_s": 0.0,
+    "total_s": 26.314
+   },
+   "spectra_per_s": 1400.9,
+   "affected_samples": [
+    "261008_RN0706-5_Rep1",
+    "261009_RN0706-11_Rep1"
+   ],
+   "wall_s": 27.89,
+   "validated_spectra": 36864,
+   "unique_ids": 36864,
+   "validated_spectra_per_s": 1321.8
+  },
+  "v2_full_incremental_noop": {
+   "run_id": "95d44f58-2997-499d-8879-80fe21970d2e",
+   "label": "bench-rerun",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/_bench/bench-r1/v2_full",
+   "manifest_objects": 37,
+   "found": 37,
+   "missing_from_source": [],
+   "to_process": 0,
+   "unchanged_skipped": 37,
+   "config_id": "8c9f04ddccb79a8f",
+   "status": "NOOP",
+   "decoded_objects": 0,
+   "timings": {
+    "discover_s": 3.272,
+    "diff_s": 1.511,
+    "total_s": 4.783
+   },
+   "wall_s": 5.85,
+   "validated_spectra": 36864,
+   "unique_ids": 36864,
+   "validated_spectra_per_s": 6300.3
+  },
+  "v1_cold_repeat": {
+   "path": "v1",
+   "new_tiles": 36,
+   "new_spectra": 36864,
+   "new_quarantine": 1,
+   "timings": {
+    "ddl_s": 3.116,
+    "parse_stage_write_s": 8.99,
+    "merge_s": 10.179,
+    "total_s": 22.285
+   },
+   "spectra_per_s": 1654.2,
+   "wall_s": 22.28,
+   "validated_spectra": 36864,
+   "unique_ids": 36864,
+   "validated_spectra_per_s": 1654.2
+  },
+  "v2_full_cold_repeat": {
+   "run_id": "25d23cd3-1c72-490d-9b63-bdcccb047385",
+   "label": "bench",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/_bench/bench-r1/v2_full_r",
+   "manifest_objects": 37,
+   "found": 37,
+   "missing_from_source": [],
+   "to_process": 37,
+   "unchanged_skipped": 0,
+   "config_id": "8c9f04ddccb79a8f",
+   "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+   "staged": {
+    "pixel": 36864,
+    "tile": 36,
+    "quarantine": 1
+   },
+   "status": "SUCCESS",
+   "decoded_objects": 37,
+   "new_spectra": 36864,
+   "quarantined": 1,
+   "timings": {
+    "discover_s": 3.267,
+    "diff_s": 0.274,
+    "decode_qc_stage_write_s": 14.303,
+    "stage_count_s": 1.377,
+    "write_spectra_s": 3.815,
+    "write_pixel_tables_s": 7.373,
+    "write_tile_tables_s": 8.888,
+    "sample_outliers_s": 2.506,
+    "total_s": 42.935
+   },
+   "spectra_per_s": 858.6,
+   "affected_samples": [
+    "261008_RN0706-5_Rep1",
+    "261009_RN0706-11_Rep1"
+   ],
+   "wall_s": 44.61,
+   "validated_spectra": 36864,
+   "unique_ids": 36864,
+   "validated_spectra_per_s": 826.3
+  }
+ },
+ "summary": {
+  "spectra": 36864,
+  "v1_best_wall_s": 22.28,
+  "v2_full_best_wall_s": 44.61,
+  "v2_common_wall_s": 27.89,
+  "speedup_common_stage": 0.8,
+  "speedup_full_vs_v1": 0.5,
+  "added_quality_cost_s": 16.72,
+  "noop_rerun_s": 5.85
+ }
+}

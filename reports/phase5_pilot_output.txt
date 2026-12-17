@@ -1,0 +1,16 @@
+REAL INPUT: Gold pilot (local), C_asls_l2 processed spectra: 36800 | QC table rows: 36864 | QC status: {'ELIGIBLE': 27110, 'WARNING': 9690, 'INVALID': 43, 'EXCLUDED': 21}
+
+[production (empty, unapproved)] 183,382 spectra/s (0.20s) | match rows 0
+  states {'UNKNOWN': 36800}
+  rationale {'NO_VALID_REFERENCES': 36800}
+
+[synthetic fixtures, no threshold (default)] 16,903 spectra/s (2.18s) | match rows 331,200
+  states {'UNKNOWN': 36800}
+  rationale {'NO_ACCEPTANCE_THRESHOLD_CONFIGURED': 36800}
+
+[synthetic fixtures, engineering thresholds, engineering_mode] 16,861 spectra/s (2.18s) | match rows 331,200
+  states {'UNKNOWN': 36800}
+  rationale {'BELOW_MIN_SCORE': 36800}
+
+peak RSS MB: 2414.1
+NOTE: fixtures are synthetic Gaussian-band test spectra; states above are NOT identifications.

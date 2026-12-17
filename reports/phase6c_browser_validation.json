@@ -1,0 +1,106 @@
+{
+  "url": "http://localhost:8501",
+  "steps": [
+    {
+      "step": 1,
+      "name": "Select sample (sidebar) \u2192 context",
+      "passed": true,
+      "detail": "\ud83c\udfaf Active context: Data Local Silver slice Sample 261009 Tile c28696413996\u2026 Pixel Row 16 \u00b7 Column 16 Channel absorbance QC limit absorbance > 2.5 ROI rows 0\u20137 \u00d7 cols 0\u20137"
+    },
+    {
+      "step": 2,
+      "name": "Select tile (sidebar) \u2192 context tile changes",
+      "passed": true,
+      "detail": "\ud83c\udfaf Active context: Data Local Silver slice Sample 261009 Tile 9b33588843fe\u2026 Pixel Row 16 \u00b7 Column 16 Channel absorbance QC limit absorbance > 2.5 ROI rows 0\u20137 \u00d7 cols 0\u20137"
+    },
+    {
+      "step": 3,
+      "name": "Click pixel \u2192 spectrum, QC flags, metadata",
+      "passed": true,
+      "detail": "\ud83c\udfaf Active context: Data Local Silver slice Sample 261009 Tile 9b33588843fe\u2026 Pixel Row 9 \u00b7 Column 21 Channel absorbance QC limit absorbance > 2.5 ROI rows 0\u20137 \u00d7 cols 0\u20137"
+    },
+    {
+      "step": 4,
+      "name": "Drag box \u2192 ROI (rows 2\u201310 \u00d7 cols 3\u201312) with statistics",
+      "passed": true,
+      "detail": "\ud83c\udfaf Active context: Data Local Silver slice Sample 261009 Tile 9b33588843fe\u2026 Pixel Row 9 \u00b7 Column 21 Channel absorbance QC limit absorbance > 2.5 ROI rows 2\u201310 \u00d7 cols 3\u201312"
+    },
+    {
+      "step": 5,
+      "name": "Neighbourhood comparison (3\u00d73) for the clicked pixel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "step": 6,
+      "name": "Detect anomalies (robust distance map + ranked table)",
+      "passed": true,
+      "detail": "he camera)\n\n57 of 1024 scored pixels flagged (robust z > 3.5); 0 not s"
+    },
+    {
+      "step": 7,
+      "name": "Switch method to PCA (parameters recomputed)",
+      "passed": true,
+      "detail": "components fitted on 972 of 1024 complete spectra (robust distance \u2264 95th percentile) expl"
+    },
+    {
+      "step": 8,
+      "name": "Inspect top anomaly \u2192 evidence (original vs reference, difference, bands, 3-method table)",
+      "passed": true,
+      "detail": "Row 7 \u00b7 Column 9"
+    },
+    {
+      "step": 9,
+      "name": "Preprocessing: toggle smoothing on A \u2192 new config id, comparison table, sensitivity chart",
+      "passed": true,
+      "detail": "425dbee2f7294d6f \u2192 858162b1fd390db9"
+    },
+    {
+      "step": 10,
+      "name": "Export sandbox result (config, lineage, label)",
+      "passed": true,
+      "detail": "config 858162b1fd390db9, spectrum e5cf8713a294913550f8\u2026"
+    },
+    {
+      "step": 11,
+      "name": "Copilot answers 6C questions from shared state (and declines polymer ID)",
+      "passed": true,
+      "detail": "6 questions"
+    },
+    {
+      "step": 12,
+      "name": "Export research summary (context incl. ROI and anomaly settings)",
+      "passed": true,
+      "detail": "{\"roi\": [2, 10, 3, 12], \"anomaly_method\": \"pca\", \"pixel_row\": 7, \"pixel_col\": 9}"
+    },
+    {
+      "step": 13,
+      "name": "Existing pages still render without exceptions",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "step": 14,
+      "name": "No external network requests; no console errors",
+      "passed": true,
+      "detail": "0 external, 0 console errors []"
+    }
+  ],
+  "page_switch_seconds": {
+    "\ud83d\uddfa\ufe0f Hyperspectral explorer": 2.22,
+    "\ud83d\udd0d Anomaly investigator": 1.96,
+    "\ud83e\uddea Preprocessing sandbox": 1.94,
+    "\ud83e\udd16 Research copilot": 1.96,
+    "\ud83c\udfe0 Research overview": 1.95,
+    "\ud83e\uddfe Sample intelligence": 1.95,
+    "\ud83d\udcc8 Spectral laboratory": 1.93,
+    "\ud83e\ude7a Quality intelligence": 1.93,
+    "\ud83e\uddec Data provenance": 2.08,
+    "\ud83d\udce4 Sample import": 1.93,
+    "\ud83d\udcd6 Glossary": 1.93
+  },
+  "external_requests": [],
+  "console_errors": [],
+  "passed": 14,
+  "total": 14
+}

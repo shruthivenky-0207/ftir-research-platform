@@ -1,0 +1,177 @@
+{
+  "index_version": "ftir_platform.identification.similarity_index/1.0.1",
+  "dataset_build": "20261123T203207Z",
+  "seed": 20261130,
+  "setup": {
+    "absorbance": {
+      "config_id": "21f115da17a3",
+      "indexed": 92343,
+      "queries": 2000,
+      "chance_agreement": 0.1697
+    },
+    "first_derivative": {
+      "config_id": "f4af83ae273b",
+      "indexed": 92343,
+      "queries": 2000,
+      "chance_agreement": 0.1697
+    }
+  },
+  "results": {
+    "absorbance:pearson": {
+      "top1_agreement_any_other": 0.627,
+      "top1_agreement_other_sample": 0.6025,
+      "per_polymer_other_sample": {
+        "Nylon": {
+          "n": 672,
+          "agreement": 0.741
+        },
+        "PE": {
+          "n": 306,
+          "agreement": 0.526
+        },
+        "PC": {
+          "n": 182,
+          "agreement": 0.714
+        },
+        "PP": {
+          "n": 182,
+          "agreement": 0.555
+        },
+        "EVA": {
+          "n": 172,
+          "agreement": 0.564
+        },
+        "PVC": {
+          "n": 141,
+          "agreement": 0.411
+        },
+        "PET/PBT": {
+          "n": 120,
+          "agreement": 0.608
+        },
+        "PU": {
+          "n": 89,
+          "agreement": 0.472
+        },
+        "PS": {
+          "n": 73,
+          "agreement": 0.301
+        },
+        "ABS/SAN": {
+          "n": 36,
+          "agreement": 0.25
+        },
+        "PMMA": {
+          "n": 27,
+          "agreement": 0.519
+        }
+      },
+      "seconds": 20.6
+    },
+    "absorbance:cosine": {
+      "top1_agreement_any_other": 0.618,
+      "top1_agreement_other_sample": 0.5845,
+      "per_polymer_other_sample": {
+        "Nylon": {
+          "n": 672,
+          "agreement": 0.74
+        },
+        "PE": {
+          "n": 306,
+          "agreement": 0.51
+        },
+        "PC": {
+          "n": 182,
+          "agreement": 0.654
+        },
+        "PP": {
+          "n": 182,
+          "agreement": 0.566
+        },
+        "EVA": {
+          "n": 172,
+          "agreement": 0.459
+        },
+        "PVC": {
+          "n": 141,
+          "agreement": 0.376
+        },
+        "PET/PBT": {
+          "n": 120,
+          "agreement": 0.583
+        },
+        "PU": {
+          "n": 89,
+          "agreement": 0.494
+        },
+        "PS": {
+          "n": 73,
+          "agreement": 0.411
+        },
+        "ABS/SAN": {
+          "n": 36,
+          "agreement": 0.194
+        },
+        "PMMA": {
+          "n": 27,
+          "agreement": 0.407
+        }
+      },
+      "seconds": 19.4
+    },
+    "first_derivative:pearson": {
+      "top1_agreement_any_other": 0.6515,
+      "top1_agreement_other_sample": 0.642,
+      "per_polymer_other_sample": {
+        "Nylon": {
+          "n": 672,
+          "agreement": 0.771
+        },
+        "PE": {
+          "n": 306,
+          "agreement": 0.552
+        },
+        "PC": {
+          "n": 182,
+          "agreement": 0.747
+        },
+        "PP": {
+          "n": 182,
+          "agreement": 0.621
+        },
+        "EVA": {
+          "n": 172,
+          "agreement": 0.541
+        },
+        "PVC": {
+          "n": 141,
+          "agreement": 0.525
+        },
+        "PET/PBT": {
+          "n": 120,
+          "agreement": 0.683
+        },
+        "PU": {
+          "n": 89,
+          "agreement": 0.427
+        },
+        "PS": {
+          "n": 73,
+          "agreement": 0.438
+        },
+        "ABS/SAN": {
+          "n": 36,
+          "agreement": 0.389
+        },
+        "PMMA": {
+          "n": 27,
+          "agreement": 0.556
+        }
+      },
+      "seconds": 19.5
+    }
+  },
+  "note": "spectral angle ranks identically to cosine (angle = arccos)",
+  "caveat": "Agreement with classifier labels (predictions), not accuracy against ground truth.",
+  "written_at": "2026-11-30T18:09:09+00:00"
+}

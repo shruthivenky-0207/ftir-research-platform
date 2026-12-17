@@ -1,0 +1,12 @@
+# FTIR Gold dashboard (Databricks App). Gavin's verified pins (commit 310f7e8) except streamlit, which is
+# the version the lab explorer is built on and which supports his persist_state widgets.
+streamlit==1.67.0
+plotly==6.9.0
+pandas==3.0.3
+numpy==2.5.1
+scipy==1.18.0
+pyyaml==6.0.3
+pillow==12.3.0
+# pyarrow 25+ segfaulted Gavin's deployed app under rerun churn with pandas 3 (see his requirements.txt)
+pyarrow==24.0.0
+databricks-sdk==0.67.0

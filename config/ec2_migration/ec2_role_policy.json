@@ -1,0 +1,51 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListBronzeBucket",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::qsd-ftir-bronze"
+    },
+    {
+      "Sid": "ReadWriteBronzeSamplesNoDelete",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:PutObject",
+        "s3:AbortMultipartUpload",
+        "s3:ListMultipartUploadParts"
+      ],
+      "Resource": "arn:aws:s3:::qsd-ftir-bronze/raw/ftir_samples/*"
+    },
+    {
+      "Sid": "CodeBundleRead",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::qsd-ftir-scripts/phase2/bundle/*"
+    },
+    {
+      "Sid": "RunOutputsWrite",
+      "Effect": "Allow",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::qsd-ftir-scripts/phase2/runs/*"
+    },
+    {
+      "Sid": "GoogleTokenParam",
+      "Effect": "Allow",
+      "Action": "ssm:GetParameter",
+      "Resource": "arn:aws:ssm:us-east-1:877955776261:parameter/ftir/phase2/gdrive_token"
+    },
+    {
+      "Sid": "DecryptViaSSMOnly",
+      "Effect": "Allow",
+      "Action": "kms:Decrypt",
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "kms:ViaService": "ssm.us-east-1.amazonaws.com"
+        }
+      }
+    }
+  ]
+}

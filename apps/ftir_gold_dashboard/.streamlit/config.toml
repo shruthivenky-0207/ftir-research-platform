@@ -1,0 +1,19 @@
+# FTIR Lab Explorer: local-only settings
+[server]
+headless = true
+maxUploadSize = 250          # MB, matches dashboard/data/sample_validator.py
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false     # no telemetry to external services
+
+[theme]
+base = "light"
+primaryColor = "#0891b2"          # scientific teal
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0b1728"
+font = "sans serif"
+
+[client]
+toolbarMode = "viewer"       # hides the "Deploy" button: no external hosting from the demo

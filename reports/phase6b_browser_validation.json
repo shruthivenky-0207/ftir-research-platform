@@ -1,0 +1,99 @@
+{
+  "url": "http://localhost:8501",
+  "checks": [
+    {
+      "check": 1,
+      "name": "Application loads",
+      "passed": true,
+      "detail": "6.2s to first render"
+    },
+    {
+      "check": 2,
+      "name": "All pages render (10 incl. copilot + glossary)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": 3,
+      "name": "Sample search works",
+      "passed": true,
+      "detail": "query 'Owytee' -> sample 261005"
+    },
+    {
+      "check": 4,
+      "name": "Sample selection propagates to context bar",
+      "passed": true,
+      "detail": "\ud83c\udfaf Active context: Data Local Silver slice Sample 261008 Tile eb4f09c680ad\u2026 Pixel Row 16 \u00b7 Column 16 Channel absorbance QC limit absorbance > 2.5"
+    },
+    {
+      "check": 5,
+      "name": "Tile selection propagates (search \u2192 Open tile \u2192 sidebar + context)",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": 6,
+      "name": "Clicking a map pixel selects it and shows its spectrum",
+      "passed": true,
+      "detail": "\ud83c\udfaf Active context: Data Local Silver slice Sample 261008 Tile eb4f09c680ad\u2026 Pixel Row 6 \u00b7 Column 20 Channel absorbance QC limit absorbance > 2.5"
+    },
+    {
+      "check": 7,
+      "name": "KPI 'Explain calculation' shows formula + substitution",
+      "passed": true,
+      "detail": "What it measures. Share of inspected spectra that carry at least one warning flag but are still processed (status WARNIN"
+    },
+    {
+      "check": 8,
+      "name": "Metrics update with the QC threshold slider (2.5 \u2192 2.0)",
+      "passed": true,
+      "detail": " absorbance > 2"
+    },
+    {
+      "check": 9,
+      "name": "Copilot answers a real metadata question",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": 10,
+      "name": "Copilot explains a calculated metric with substitution",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": 11,
+      "name": "Copilot declines unsupported polymer identification",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": 12,
+      "name": "Uploaded real OPUS tile validates and is exposed to the copilot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": 13,
+      "name": "Local export works (comparison CSV header + research summary JSON)",
+      "passed": true,
+      "detail": "# sample: upload:0b5bc1dab1da | active tile sha256: upload:0b5bc1dab1da | selected pixel: Row 6 Colu"
+    },
+    {
+      "check": 14,
+      "name": "No external network requests",
+      "passed": true,
+      "detail": "0 external: []"
+    },
+    {
+      "check": 15,
+      "name": "Existing functionality still operational (provenance, glossary, no exceptions, no console errors)",
+      "passed": true,
+      "detail": "console errors: []"
+    }
+  ],
+  "external_requests": [],
+  "console_errors": [],
+  "passed": 15,
+  "total": 15
+}

@@ -1,0 +1,151 @@
+{
+  "tile_count": {
+    "pass": true,
+    "value": 2985
+  },
+  "spectra_count == tiles*1024": {
+    "pass": true,
+    "value": 3056640
+  },
+  "quarantine_count": {
+    "pass": true,
+    "value": 1
+  },
+  "spectrum_id_unique": {
+    "pass": true,
+    "value": "dupes=0"
+  },
+  "tile_path_unique": {
+    "pass": true,
+    "value": "dupes=0"
+  },
+  "every_tile_has_npx*npy_spectra": {
+    "pass": true,
+    "value": "incomplete_tiles=0"
+  },
+  "no_orphan_spectra": {
+    "pass": true,
+    "value": 0
+  },
+  "no_file_in_both_tiles_and_quarantine": {
+    "pass": true,
+    "value": 0
+  },
+  "array_lengths_equal_n_points": {
+    "pass": true,
+    "value": 0
+  },
+  "lineage_complete_and_phase2_sha256_match": {
+    "pass": true,
+    "value": "violations=0"
+  },
+  "crashed_run_left_no_rows": {
+    "pass": true,
+    "value": 0
+  },
+  "ab_equals_log10(ScRf/ScSm)_sample_finite": {
+    "pass": true,
+    "value": 1.4432555861532137e-07
+  },
+  "nonfinite": {
+    "spectra": 201,
+    "tiles": 61
+  },
+  "nonfinite_values_always_flagged": {
+    "pass": true,
+    "value": 0
+  },
+  "single_spectral_axis": {
+    "pass": true,
+    "value": 1
+  },
+  "qc_flag_counts": {
+    "AB_BELOW_NEG_0_1": 14024,
+    "AB_ABOVE_2_5": 200925,
+    "NONFINITE_VALUES": 201
+  },
+  "quarantine": [
+    {
+      "bronze_path": "261009_RN0706-11_Rep1/RN0706-11_Rep1_reg1/FPA_trans/RN0706-11_Rep1_reg1_13.0",
+      "quarantine_code": "NO_SPECTRAL_DATA",
+      "file_length": 4096
+    }
+  ],
+  "runs": [
+    {
+      "label": "A-targeted-10",
+      "status": "SUCCESS",
+      "processed_files": 10,
+      "new_tiles": 9,
+      "new_spectra": 9216,
+      "new_quarantine": 1
+    },
+    {
+      "label": "B-idempotency-rerun",
+      "status": "NOOP",
+      "processed_files": 0,
+      "new_tiles": 0,
+      "new_spectra": 0,
+      "new_quarantine": 0
+    },
+    {
+      "label": "B-idempotency-rerun",
+      "status": "NOOP",
+      "processed_files": 0,
+      "new_tiles": 0,
+      "new_spectra": 0,
+      "new_quarantine": 0
+    },
+    {
+      "label": "B-idempotency-rerun-2",
+      "status": "NOOP",
+      "processed_files": 0,
+      "new_tiles": 0,
+      "new_spectra": 0,
+      "new_quarantine": 0
+    },
+    {
+      "label": "C-simulated-crash",
+      "status": "FAILED_SIMULATED",
+      "processed_files": 3,
+      "new_tiles": 0,
+      "new_spectra": 0,
+      "new_quarantine": 0
+    },
+    {
+      "label": "C-simulated-crash",
+      "status": "FAILED_SIMULATED",
+      "processed_files": 3,
+      "new_tiles": 0,
+      "new_spectra": 0,
+      "new_quarantine": 0
+    },
+    {
+      "label": "D-recovery-rerun",
+      "status": "SUCCESS",
+      "processed_files": 3,
+      "new_tiles": 3,
+      "new_spectra": 3072,
+      "new_quarantine": 0
+    },
+    {
+      "label": "E-full-load-2",
+      "status": "SUCCESS",
+      "processed_files": 2973,
+      "new_tiles": 2973,
+      "new_spectra": 3044352,
+      "new_quarantine": 0
+    }
+  ],
+  "per_sample": [
+    {
+      "sample": "261008_RN0706-5_Rep1",
+      "tiles": 471
+    },
+    {
+      "sample": "261009_RN0706-11_Rep1",
+      "tiles": 2514
+    }
+  ],
+  "all_pass": true
+}

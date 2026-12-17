@@ -1,0 +1,46 @@
+[project]
+name = "ftir-platform"
+version = "0.1.0"
+description = "FTIR microplastics research data platform (Texas A&M)"
+requires-python = ">=3.12"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["cloud: requires live AWS/Databricks auth (deselect with -m 'not cloud')"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "scripts"]
+extend-exclude = [".claude"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+ignore = ["S101"]
+
+[tool.ruff.lint.per-file-ignores]
+# SQL is built only from module constants (schema names), never from user input
+"databricks/*.py" = ["S608", "E501"]
+# Gold QC rule texts / docstrings document thresholds verbatim
+"src/ftir_platform/gold/*.py" = ["E501"]
+"src/ftir_platform/silver_v2/*.py" = ["E501"]
+"src/ftir_platform/gavin/*.py" = ["E501"]
+"scripts/evaluate_similarity.py" = ["E501"]
+"src/ftir_platform/gold_v2/*.py" = ["E501"]
+"apps/ftir_gold_dashboard/*.py" = ["E501"]
+"scripts/gavin_parity.py" = ["E501"]
+# v1 benchmark SQL is the v1 pipeline text with table names replaced by the run's own output paths
+"src/ftir_platform/silver_v2/v1_bench.py" = ["E501", "S608"]
+"tests/silver_v2/*.py" = ["E501"]
+"tests/test_gavin_rules.py" = ["E501", "S603"]
+"src/ftir_platform/silver_reader.py" = ["E501"]
+"scripts/gold_*.py" = ["E501", "S603"]
+"tests/gold/*.py" = ["E501", "S603", "S607"]
+"tests/identification/*.py" = ["E501", "S603"]
+"src/ftir_platform/identification/*.py" = ["E501"]
+"dashboard/**/*.py" = ["E501"]
+"tests/dashboard/*.py" = ["E501", "S603", "S310"]

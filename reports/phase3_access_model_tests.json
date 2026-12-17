@@ -1,0 +1,68 @@
+{
+  "run": "20261109T195345Z",
+  "results": [
+    {
+      "test": "A1 Bronze read real tile via UC volume",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true,
+      "detail": "11522072 B"
+    },
+    {
+      "test": "A2 Bronze WRITE probe (new, non-existent path) refused",
+      "expected": "('PermissionDenied', 'BadRequest', 'Forbidden', 'DatabricksError', 'InvalidParameterValue')",
+      "actual": "PermissionDenied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "A3 Bronze DELETE probe (non-existent path) refused",
+      "expected": "('PermissionDenied', 'BadRequest', 'Forbidden', 'DatabricksError', 'InvalidParameterValue', 'NotFound')",
+      "actual": "PermissionDenied",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "A4 Bronze probe did not get created",
+      "expected": "NotFound",
+      "actual": "NotFound",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "B1 Silver staging WRITE",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "B2 Silver staging READ back == written",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "B3 Silver staging DELETE (cleanup)",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "B4 Silver test file gone",
+      "expected": "NotFound",
+      "actual": "NotFound",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "test": "C1 Bronze tile unchanged after tests",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

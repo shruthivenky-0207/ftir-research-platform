@@ -1,0 +1,21 @@
+{
+  "Version": "2012-10-17",
+  "Id": "ftir-bronze-raw-protection-v1",
+  "Statement": [
+    {
+      "Sid": "DenyDeleteOfRawObjectsAndVersions",
+      "Effect": "Deny",
+      "Principal": "*",
+      "Action": ["s3:DeleteObject", "s3:DeleteObjectVersion"],
+      "Resource": "arn:aws:s3:::qsd-ftir-bronze/raw/*"
+    },
+    {
+      "Sid": "DenyRawWritesWithoutIfNoneMatch",
+      "Effect": "Deny",
+      "Principal": "*",
+      "Action": "s3:PutObject",
+      "Resource": "arn:aws:s3:::qsd-ftir-bronze/raw/*",
+      "Condition": {"Null": {"s3:if-none-match": "true"}}
+    }
+  ]
+}

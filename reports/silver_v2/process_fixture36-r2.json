@@ -1,0 +1,18 @@
+{
+ "run_id": "70d8ee61-a88f-471e-852a-9b867d3dc380",
+ "label": "fixture36-r2",
+ "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36",
+ "manifest_objects": 37,
+ "found": 37,
+ "missing_from_source": [],
+ "to_process": 0,
+ "unchanged_skipped": 37,
+ "config_id": "8c9f04ddccb79a8f",
+ "status": "NOOP",
+ "decoded_objects": 0,
+ "timings": {
+  "discover_s": 3.898,
+  "diff_s": 1.582,
+  "total_s": 5.48
+ }
+}

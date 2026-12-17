@@ -1,0 +1,24 @@
+{
+  "inventory_files": 21265,
+  "inventory_bytes": 139944980422,
+  "report_rows": 21265,
+  "status_counts": {
+    "ALREADY_VERIFIED": 10866,
+    "UPLOADED_VERIFIED": 10399
+  },
+  "verified_files": 21265,
+  "verified_bytes": 139944980422,
+  "full_byte_rehash_files": 10399,
+  "not_yet_migrated": 0,
+  "s3_objects_under_prefix": 21265,
+  "s3_bytes_under_prefix": 139944980422,
+  "verified_missing_in_s3": [],
+  "verified_size_mismatch_s3": [],
+  "s3_objects_not_in_inventory": [],
+  "dbx_dirs_listed": 222,
+  "dbx_dirs_scope": "all",
+  "dbx_files_expected_in_listed_dirs": 21265,
+  "dbx_files_visible": 21265,
+  "dbx_expected_but_missing": [],
+  "dbx_size_mismatch": []
+}

@@ -1,0 +1,10 @@
+# FTIR Lab Explorer (local). Installed into the project venv (.venv) alongside ../requirements.txt
+streamlit>=1.40
+plotly>=5.24
+numpy>=2.0
+pandas>=2.2
+pyarrow>=17
+scipy>=1.14        # exploratory baseline/peak indicators (ftir_platform.gold)
+deltalake>=0.25    # reads the LOCAL Gold pilot Delta tables only
+# optional, for the browser smoke test:
+playwright>=1.40

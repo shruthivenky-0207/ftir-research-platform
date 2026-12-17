@@ -1,0 +1,37 @@
+{
+ "run_id": "0d5a49ea-d03f-4844-963e-43eb179ae6f1",
+ "label": "fixture36-r1",
+ "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36",
+ "manifest_objects": 37,
+ "found": 37,
+ "missing_from_source": [],
+ "to_process": 37,
+ "unchanged_skipped": 0,
+ "config_id": "8c9f04ddccb79a8f",
+ "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+ "staged": {
+  "pixel": 36864,
+  "tile": 36,
+  "quarantine": 1
+ },
+ "status": "SUCCESS",
+ "decoded_objects": 37,
+ "new_spectra": 36864,
+ "quarantined": 1,
+ "timings": {
+  "discover_s": 5.808,
+  "diff_s": 0.391,
+  "decode_qc_stage_write_s": 33.671,
+  "stage_count_s": 2.927,
+  "write_spectra_s": 4.853,
+  "write_pixel_tables_s": 8.36,
+  "write_tile_tables_s": 9.865,
+  "sample_outliers_s": 2.794,
+  "total_s": 70.139
+ },
+ "spectra_per_s": 525.6,
+ "affected_samples": [
+  "261008_RN0706-5_Rep1",
+  "261009_RN0706-11_Rep1"
+ ]
+}

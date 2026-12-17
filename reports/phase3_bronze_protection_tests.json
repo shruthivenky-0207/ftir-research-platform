@@ -1,0 +1,120 @@
+{
+  "run": "20261109T195140Z",
+  "probe_prefix": "raw/_protection_tests/20261109T195140Z",
+  "results": [
+    {
+      "test": "1 new object WITH If-None-Match (ingest)",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true
+    },
+    {
+      "test": "2 overwrite WITHOUT If-None-Match",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "3 overwrite WITH If-None-Match (key exists)",
+      "expected": "PreconditionFailed",
+      "actual": "PreconditionFailed",
+      "pass": true
+    },
+    {
+      "test": "4 DeleteObject (would create delete marker)",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "5 DeleteObjectVersion (permanent purge)",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "6 DeleteObjects batch",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "7 GetObject probe bytes intact",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true
+    },
+    {
+      "test": "8 multipart upload completes WITH If-None-Match",
+      "expected": "True",
+      "actual": "True",
+      "pass": true
+    },
+    {
+      "test": "9 multipart full-object CRC64NVME stored == local",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true
+    },
+    {
+      "test": "10 multipart repeat on existing key -> refused, aborted",
+      "expected": "False",
+      "actual": "False",
+      "pass": true
+    },
+    {
+      "test": "11 no dangling multipart uploads",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    },
+    {
+      "test": "12 PutBucketVersioning (no-op Enabled) blocked",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "13 PutLifecycleConfiguration (disabled rule) blocked",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "14 HEAD real lab file (read path unaffected)",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true
+    },
+    {
+      "test": "15 ListObjectsV2 raw/ (read path unaffected)",
+      "expected": "OK",
+      "actual": "OK",
+      "pass": true
+    },
+    {
+      "test": "16 multipart OVERWRITE existing key, complete WITHOUT If-None-Match",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "17 multipart NEW key, complete WITHOUT If-None-Match",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "18 CopyObject onto existing key WITHOUT If-None-Match",
+      "expected": "AccessDenied",
+      "actual": "AccessDenied",
+      "pass": true
+    },
+    {
+      "test": "19 no dangling multipart uploads after negative tests",
+      "expected": "0",
+      "actual": "0",
+      "pass": true
+    }
+  ]
+}

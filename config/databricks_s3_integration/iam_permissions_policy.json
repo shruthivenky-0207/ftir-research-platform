@@ -1,0 +1,24 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ListBronzeFtirSamplesPrefix",
+      "Effect": "Allow",
+      "Action": ["s3:ListBucket", "s3:GetBucketLocation"],
+      "Resource": "arn:aws:s3:::qsd-ftir-bronze",
+      "Condition": {"StringLike": {"s3:prefix": ["raw/ftir_samples", "raw/ftir_samples/*", "", "raw/", "raw"]}}
+    },
+    {
+      "Sid": "ReadBronzeFtirSamples",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:GetObjectVersion"],
+      "Resource": "arn:aws:s3:::qsd-ftir-bronze/raw/ftir_samples/*"
+    },
+    {
+      "Sid": "SelfAssumeForUC",
+      "Effect": "Allow",
+      "Action": "sts:AssumeRole",
+      "Resource": "arn:aws:iam::877955776261:role/databricks-uc-ftir-bronze-read"
+    }
+  ]
+}

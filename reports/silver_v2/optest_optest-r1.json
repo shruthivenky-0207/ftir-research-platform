@@ -1,0 +1,258 @@
+{
+ "source_copies": [
+  "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg1/FPA_trans/RN0706-5_Rep1_reg1_58.0",
+  "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg1/FPA_trans/RN0706-5_Rep1_reg1_9.0",
+  "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg10/FPA_trans/RN0706-5_Rep1_reg10_43.0",
+  "261009_RN0706-11_Rep1/RN0706-11_Rep1_reg1/FPA_trans/RN0706-11_Rep1_reg1_13.0"
+ ],
+ "spares": [
+  "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg10/FPA_trans/RN0706-5_Rep1_reg10_50.0",
+  "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg12/FPA_trans/RN0706-5_Rep1_reg12_32.0"
+ ],
+ "runs": {
+  "A": {
+   "run_id": "fba00d60-c2b6-4821-acf3-21873ec80d99",
+   "label": "A_cold",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/optest/out",
+   "manifest_objects": 5,
+   "found": 4,
+   "missing_from_source": [
+    "261008_RN0706-5_Rep1/does_not_exist/FPA_trans/missing_reg1_0.0"
+   ],
+   "to_process": 4,
+   "unchanged_skipped": 0,
+   "config_id": "8c9f04ddccb79a8f",
+   "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+   "staged": {
+    "tile": 3,
+    "pixel": 3072,
+    "quarantine": 1
+   },
+   "status": "SUCCESS",
+   "decoded_objects": 4,
+   "new_spectra": 3072,
+   "quarantined": 1,
+   "timings": {
+    "discover_s": 1.69,
+    "diff_s": 0.174,
+    "decode_qc_stage_write_s": 11.306,
+    "stage_count_s": 0.958,
+    "write_spectra_s": 2.738,
+    "write_pixel_tables_s": 6.086,
+    "write_tile_tables_s": 6.888,
+    "sample_outliers_s": 2.543,
+    "total_s": 32.979
+   },
+   "spectra_per_s": 93.2,
+   "affected_samples": [
+    "261008_RN0706-5_Rep1",
+    "261009_RN0706-11_Rep1"
+   ]
+  },
+  "B": {
+   "run_id": "f4dd9890-a92a-4bcd-924f-50a4cb26438d",
+   "label": "B_unchanged",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/optest/out",
+   "manifest_objects": 5,
+   "found": 4,
+   "missing_from_source": [
+    "261008_RN0706-5_Rep1/does_not_exist/FPA_trans/missing_reg1_0.0"
+   ],
+   "to_process": 0,
+   "unchanged_skipped": 4,
+   "config_id": "8c9f04ddccb79a8f",
+   "status": "NOOP",
+   "decoded_objects": 0,
+   "timings": {
+    "discover_s": 1.13,
+    "diff_s": 1.453,
+    "total_s": 2.583
+   }
+  },
+  "C": {
+   "run_id": "36f8d522-d780-439a-afa2-46959c8dc839",
+   "label": "C_one_changed",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/optest/out",
+   "manifest_objects": 5,
+   "found": 4,
+   "missing_from_source": [
+    "261008_RN0706-5_Rep1/does_not_exist/FPA_trans/missing_reg1_0.0"
+   ],
+   "to_process": 1,
+   "unchanged_skipped": 3,
+   "config_id": "8c9f04ddccb79a8f",
+   "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+   "staged": {
+    "pixel": 1024,
+    "tile": 1
+   },
+   "status": "SUCCESS",
+   "decoded_objects": 1,
+   "new_spectra": 1024,
+   "quarantined": 0,
+   "timings": {
+    "discover_s": 1.12,
+    "diff_s": 1.569,
+    "decode_qc_stage_write_s": 4.656,
+    "stage_count_s": 0.864,
+    "write_spectra_s": 3.851,
+    "write_pixel_tables_s": 7.417,
+    "write_tile_tables_s": 7.204,
+    "sample_outliers_s": 2.659,
+    "total_s": 29.858
+   },
+   "spectra_per_s": 34.3,
+   "affected_samples": [
+    "261008_RN0706-5_Rep1"
+   ]
+  },
+  "E": {
+   "run_id": "a7d88b6f-7c59-4eaa-95ff-ddb3e44f1a44",
+   "label": "E_retry",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/optest/out",
+   "manifest_objects": 5,
+   "found": 4,
+   "missing_from_source": [
+    "261008_RN0706-5_Rep1/does_not_exist/FPA_trans/missing_reg1_0.0"
+   ],
+   "to_process": 1,
+   "unchanged_skipped": 3,
+   "config_id": "8c9f04ddccb79a8f",
+   "conf_note": "[CONFIG_NOT_AVAILABLE.WITHOUT_SUGGESTION] Configuration spark.sql.files.openCostInBytes is not available.  SQLSTATE: 42K0I\n\nJVM stacktrace:\norg.apache.spark.sql.AnalysisException\n\tat com.databricks.sq",
+   "staged": {
+    "pixel": 1024,
+    "tile": 1
+   },
+   "status": "SUCCESS",
+   "decoded_objects": 1,
+   "new_spectra": 1024,
+   "quarantined": 0,
+   "timings": {
+    "discover_s": 1.014,
+    "diff_s": 1.164,
+    "decode_qc_stage_write_s": 4.505,
+    "stage_count_s": 0.748,
+    "write_spectra_s": 2.341,
+    "write_pixel_tables_s": 6.242,
+    "write_tile_tables_s": 6.623,
+    "sample_outliers_s": 2.385,
+    "total_s": 25.52
+   },
+   "spectra_per_s": 40.1,
+   "affected_samples": [
+    "261008_RN0706-5_Rep1"
+   ]
+  },
+  "F": {
+   "run_id": "a1fcd718-5ab9-4e5c-bab7-823570bf34b0",
+   "label": "F_unchanged_after_retry",
+   "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/optest/out",
+   "manifest_objects": 5,
+   "found": 4,
+   "missing_from_source": [
+    "261008_RN0706-5_Rep1/does_not_exist/FPA_trans/missing_reg1_0.0"
+   ],
+   "to_process": 0,
+   "unchanged_skipped": 4,
+   "config_id": "8c9f04ddccb79a8f",
+   "status": "NOOP",
+   "decoded_objects": 0,
+   "timings": {
+    "discover_s": 1.006,
+    "diff_s": 1.148,
+    "total_s": 2.154
+   }
+  }
+ },
+ "checks": {
+  "cold: 3 tiles, 1 quarantined, 3072 spectra": {
+   "pass": true,
+   "value": {
+    "spectra": 3072,
+    "unique": 3072,
+    "by_tile": {
+     "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg1/FPA_trans/RN0706-5_Rep1_reg1_58.0": [
+      "04d71823b144da78b330981059bd6d9ddb89f3fa7d6423e44d5f99ecc8072ffa",
+      "fba00d60-c2b6-4821-acf3-21873ec80d99"
+     ],
+     "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg1/FPA_trans/RN0706-5_Rep1_reg1_9.0": [
+      "23e5ef2b5c2b5f14a05b7d50ddfab3513f88041c5ddfe2eca0d69366c2cb841f",
+      "fba00d60-c2b6-4821-acf3-21873ec80d99"
+     ],
+     "261008_RN0706-5_Rep1/RN0706-5_Rep1_reg10/FPA_trans/RN0706-5_Rep1_reg10_43.0": [
+      "9e909c62da88f24f11b9151d06768186187dafdf6716b33f83e1b59e0180f910",
+      "fba00d60-c2b6-4821-acf3-21873ec80d99"
+     ]
+    },
+    "tiles": 3,
+    "quarantine": 1,
+    "versions": {
+     "spectra": 0,
+     "pixel_quality": 0,
+     "tiles": 0
+    }
+   }
+  },
+  "missing source object reported, run continues": {
+   "pass": true,
+   "value": [
+    "261008_RN0706-5_Rep1/does_not_exist/FPA_trans/missing_reg1_0.0"
+   ]
+  },
+  "corrupt real file quarantined with stable code": {
+   "pass": true,
+   "value": "NO_SPECTRAL_DATA"
+  },
+  "missing subtraction reference -> explicit status, corrected NULL": {
+   "pass": true,
+   "value": {
+    "k": 1,
+    "s": "REFERENCE_UNAVAILABLE",
+    "nn": 0
+   }
+  },
+  "unchanged rerun: zero decodes": {
+   "pass": true,
+   "value": "NOOP"
+  },
+  "unchanged rerun: no table versions added, zero duplicate rows": {
+   "pass": true,
+   "value": {
+    "spectra": 0,
+    "pixel_quality": 0,
+    "tiles": 0
+   }
+  },
+  "one changed source: exactly 1 object decoded": {
+   "pass": true,
+   "value": 1
+  },
+  "one changed source: its rows replaced (new sha), others untouched, no dupes": {
+   "pass": true,
+   "value": {
+    "changed_new_sha": "4468be010bc2",
+    "others_same": true
+   }
+  },
+  "partial failure raised": {
+   "pass": true,
+   "value": "SIMULATED FAILURE after spectra write, before tiles commit"
+  },
+  "after partial failure: tiles fingerprint not committed": {
+   "pass": true,
+   "value": "spectra replaced, tiles still old"
+  },
+  "retry: 1 object decoded, all tables consistent, zero duplicates": {
+   "pass": true,
+   "value": {
+    "decoded": 1,
+    "spectra": 3072
+   }
+  },
+  "rerun after retry: NOOP": {
+   "pass": true,
+   "value": "NOOP"
+  }
+ },
+ "all_pass": true
+}
