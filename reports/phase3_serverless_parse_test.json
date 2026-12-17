@@ -1,0 +1,73 @@
+{
+  "env": {
+    "python": "3.12.3",
+    "numpy": "1.26.4",
+    "h5py": "3.16.0",
+    "hdf5": "2.0.0",
+    "parser": "ftir_platform.opus/1.0.0"
+  },
+  "checks": {
+    "opus_parsed": {
+      "pass": true,
+      "detail": "32x32 px, 882 pts, ['ScSm', 'ScRf', 'AB']"
+    },
+    "ab_identity": {
+      "pass": true,
+      "detail": "enforced inside parse_opus (tol 1e-5)"
+    },
+    "finite_ScSm": {
+      "pass": true,
+      "detail": "shape=(1024, 882) dtype=float32"
+    },
+    "finite_ScRf": {
+      "pass": true,
+      "detail": "shape=(1024, 882) dtype=float32"
+    },
+    "finite_AB": {
+      "pass": true,
+      "detail": "shape=(1024, 882) dtype=float32"
+    },
+    "axis_monotonic_desc": {
+      "pass": true,
+      "detail": "3996.3595->1199.8601"
+    },
+    "axis_range_mid_ir": {
+      "pass": true,
+      "detail": ""
+    },
+    "cube_sample_equals_tile_ScSm": {
+      "pass": true,
+      "detail": ""
+    },
+    "cube_ref_equals_tile_ScRf": {
+      "pass": true,
+      "detail": ""
+    },
+    "cube_wavenumbers_equal": {
+      "pass": true,
+      "detail": ""
+    },
+    "cube_timestamp_equal": {
+      "pass": true,
+      "detail": "20:15:49 (GMT-5)"
+    },
+    "delta_rowcount": {
+      "pass": true,
+      "detail": "1024"
+    },
+    "spectrum_id_unique": {
+      "pass": true,
+      "detail": ""
+    },
+    "roundtrip_values_exact": {
+      "pass": true,
+      "detail": ""
+    },
+    "bronze_source_unchanged": {
+      "pass": true,
+      "detail": "0b5bc1dab1da9a98"
+    }
+  },
+  "elapsed_s": 17.6,
+  "all_pass": true
+}

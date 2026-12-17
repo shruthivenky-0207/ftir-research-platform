@@ -1,0 +1,8 @@
+command: ["streamlit", "run", "app.py"]
+env:
+  - name: FTIR_GOLD_VOLUME
+    value: "/Volumes/workspace/ftir_gold/dashboard"
+  - name: FTIR_GOLD_CACHE
+    value: "/tmp/ftir_gold"
+  - name: STREAMLIT_BROWSER_GATHER_USAGE_STATS
+    value: "false"

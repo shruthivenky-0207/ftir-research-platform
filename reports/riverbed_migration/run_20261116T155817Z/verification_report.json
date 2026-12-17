@@ -1,0 +1,24 @@
+{
+  "generated_utc": "2026-11-16T20:49:03+00:00",
+  "started_utc": "2026-11-16T15:58:17Z",
+  "instance_type": "m7i-flex.large",
+  "bucket": "qsd-ftir-bronze",
+  "dest_prefix": "raw/ftir_samples/source=gdrive_riverbed_sediment/batch=20261116",
+  "source_files": 241890,
+  "source_bytes": 186896960437,
+  "verified_files": 241888,
+  "verified_bytes": 186895742488,
+  "status_counts": {
+    "UPLOADED_VERIFIED": 241888,
+    "SKIPPED_GOOGLE_NATIVE": 1,
+    "FAILED": 1
+  },
+  "destination_objects_under_prefix": 241888,
+  "destination_bytes_under_prefix": 186895742488,
+  "key_collisions": 0,
+  "verified_but_size_mismatch_or_missing": [],
+  "google_native_files": 1,
+  "naming_exceptions": 1876,
+  "final_status": "PARTIAL",
+  "blocker": ""
+}

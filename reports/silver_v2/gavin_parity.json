@@ -1,0 +1,127 @@
+{
+ "gavin_commit": "310f7e8389c59e3008a23f0c59a045132ab45bbf",
+ "reference_rows": 89799,
+ "raw_pred_rows": 89799,
+ "classification": {
+  "matched_rows": 89799,
+  "failed": {
+   "mismatch": 0
+  },
+  "signal_dropped": {
+   "mismatch": 0
+  },
+  "polymer": {
+   "mismatch": 0
+  },
+  "polymer_confidence": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "is_plastic": {
+   "mismatch": 0
+  },
+  "spectral_quality": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "quality_available": {
+   "mismatch": 0
+  }
+ },
+ "classification_key_coverage": {
+  "reference_rows_with_raw_prediction": 89799,
+  "reference_rows_without_raw_prediction(image_only/refined)": 0,
+  "raw_rows_not_in_reference(dropped_by_refined_geometry_or_excluded)": 0
+ },
+ "shape_regions_in_checkout": 48,
+ "shape_metrics": {
+  "matched_rows": 918,
+  "area_um2": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "perimeter_um": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 2.2737367544323206e-13
+  },
+  "major_axis_um": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 2.7284841053187847e-12
+  },
+  "minor_axis_um": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 3.637978807091713e-12
+  },
+  "aspect_ratio": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 5.657696533489798e-13
+  },
+  "circularity": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 6.661338147750939e-16
+  },
+  "feret_max_um": {
+   "nan_placement_mismatch": 0,
+   "value_mismatch": 0,
+   "max_abs_diff": 1.1368683772161603e-13
+  }
+ },
+ "sample_summary": {
+  "port_rows": 136,
+  "ref_rows": 136,
+  "unmatched": 0,
+  "sample_date": {
+   "mismatch": 0
+  },
+  "replicate": {
+   "mismatch": 0
+  },
+  "n_particles": {
+   "mismatch": 0
+  },
+  "n_failed": {
+   "mismatch": 0
+  },
+  "n_regions_imaged": {
+   "mismatch": 0
+  },
+  "n_regions_with_particles": {
+   "mismatch": 0
+  },
+  "top_polymers": {
+   "mismatch": 0
+  },
+  "mean_area_um2": {
+   "nan_placement_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "median_area_um2": {
+   "nan_placement_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "pct_quality_scored": {
+   "nan_placement_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "pct_interpretable": {
+   "nan_placement_mismatch": 0,
+   "max_abs_diff": 0.0
+  },
+  "refinement_complete": {
+   "mismatch": 0
+  }
+ },
+ "total_mismatches": {
+  "classification": 0,
+  "shape_metrics": 0,
+  "sample_summary": 0
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "Sid": "DenyVersioningAndLifecycleChanges",
+  "Effect": "Deny",
+  "Principal": "*",
+  "Action": ["s3:PutBucketVersioning", "s3:PutLifecycleConfiguration"],
+  "Resource": "arn:aws:s3:::qsd-ftir-bronze"
+}

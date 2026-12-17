@@ -1,0 +1,77 @@
+{
+  "engineering": {
+    "every_input_has_one_qc_row": {
+      "pass": true,
+      "value": 36864
+    },
+    "processed + exceptions == inputs (mutually exclusive)": {
+      "pass": true,
+      "value": {
+        "processed": 36800,
+        "exceptions": 64
+      }
+    },
+    "no_duplicate_business_keys": {
+      "pass": true,
+      "value": 0
+    },
+    "lineage_complete (Gold->Silver->Bronze->Drive)": {
+      "pass": true,
+      "value": 0
+    },
+    "processed_outputs_finite": {
+      "pass": true,
+      "value": 0
+    },
+    "l2_norm_is_1": {
+      "pass": true,
+      "value": "atol 1e-5 (float32)"
+    },
+    "exceptions_have_reasons": {
+      "pass": true,
+      "value": {
+        "INVALID": 43,
+        "EXCLUDED": 21
+      }
+    },
+    "runs_committed": {
+      "pass": true,
+      "value": {
+        "COMMITTED": 2
+      }
+    },
+    "bitwise_identical_after_crash_and_resume": {
+      "pass": true,
+      "value": 36800
+    },
+    "silver_versions_unchanged": {
+      "pass": true,
+      "value": {
+        "spectra": 5,
+        "opus_tiles": 4,
+        "quarantine": 3
+      }
+    }
+  },
+  "scientific_indicators": {
+    "sampled_spectra": 4000,
+    "max_shift_cm1_p95": 6.348466270807876,
+    "max_shift_cm1_max": 6.348466270807876,
+    "spectra_with_lost_peaks_frac": 0.60375,
+    "lost_peaks_per_spectrum_mean": 1.59125,
+    "new_peaks_per_spectrum_mean": 7.2125,
+    "rel_prominence_change_median": 0.010704953851358952,
+    "clear_peaks_total": 169793,
+    "clear_peaks_lost": 1324,
+    "clear_peak_loss_rate": 0.007797730177333577,
+    "tolerances_engineering": {
+      "max_shift_cm1": 6.35,
+      "clear_peak_loss_rate": 0.02,
+      "rel_prominence_change_median": 0.05
+    },
+    "note": "Per-spectrum 'any peak lost' is dominated by marginal noise-level peaks near the detection threshold (diagnosed: 80% of lost peaks < 2x threshold, mostly 1800-2700 cm^-1), so acceptance uses the clear-peak loss rate. Engineering tolerances (2 grid points < 8 cm^-1 resolution). Scientific acceptance pending researcher review and a polymer reference library.",
+    "within_engineering_tolerances": true
+  },
+  "variant": "C_asls_l2",
+  "config_id": "425dbee2f7294d6f"
+}

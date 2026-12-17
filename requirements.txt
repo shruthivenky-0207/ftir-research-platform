@@ -1,0 +1,20 @@
+# FTIR microplastics platform - core dev dependencies (Phase 1)
+# Heavy scientific/ML frameworks intentionally excluded until an approved later phase.
+boto3[crt]>=1.35  # [crt] required for `aws login` credential provider
+botocore[crt]>=1.35
+databricks-sdk>=0.40
+google-api-python-client>=2.150
+google-auth>=2.35
+google-auth-oauthlib>=1.2
+python-dotenv>=1.0
+pandas>=2.2
+numpy>=2.0
+pytest>=8.3
+ruff>=0.8
+h5py>=3.12  # Phase 3: HDF5 inspection/cross-validation
+pyarrow>=17  # Phase 3: local test of Databricks mapInArrow path
+scipy>=1.14  # Phase 4: AsLS baseline, Savitzky-Golay, peak finding
+deltalake>=0.25  # Phase 4: read-only local access to Silver Delta tables
+matplotlib>=3.9  # Phase 4: review overlays
+streamlit>=1.40  # Phase 6A local dashboard
+plotly>=5.24  # Phase 6A local dashboard

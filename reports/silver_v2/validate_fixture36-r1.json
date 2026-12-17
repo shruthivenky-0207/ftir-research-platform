@@ -1,0 +1,255 @@
+{
+ "out": "/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36",
+ "counts": {
+  "tiles": 36,
+  "quarantine": 1,
+  "spectra": 36864,
+  "pixel_quality": 36864,
+  "pixel_decisions": 36864,
+  "corrected_spectra": 36864,
+  "tile_summary": 36,
+  "sample_outliers": 216
+ },
+ "lineage": {
+  "with_version": 36,
+  "with_drive": 36,
+  "sha_match": 36,
+  "configs": 1,
+  "parsers": 1
+ },
+ "physical_locations": {
+  "spectra": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/spectra",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/spectra",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "pixel_quality": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/pixel_quality",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/pixel_quality",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "pixel_decisions": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/pixel_decisions",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/pixel_decisions",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "corrected_spectra": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/corrected_spectra",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/corrected_spectra",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "tiles": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/tiles",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/tiles",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "tile_summary": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/tile_summary",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/tile_summary",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "quarantine": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/quarantine",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/quarantine",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "sample_outliers": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/sample_outliers",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/sample_outliers",
+   "delta_log_commits_listed_at_s3": 1
+  },
+  "ingest_runs": {
+   "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/ingest_runs",
+   "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/ingest_runs",
+   "delta_log_commits_listed_at_s3": 1
+  }
+ },
+ "volume": {
+  "name": "workspace.ftir_silver.staging",
+  "storage_location": "s3://qsd-ftir-silver/_staging"
+ },
+ "subtraction_status": [
+  {
+   "subtraction_status": "REFERENCE_UNAVAILABLE",
+   "n": 36864,
+   "non_null": 0
+  }
+ ],
+ "parity_vs_silver_v1": {
+  "v2_rows": 36864,
+  "matched_in_v1": 36864,
+  "pixel_index_mismatch": 0,
+  "position_mismatch": 0,
+  "absorbance_mismatch": 0,
+  "scsm_mismatch": 0,
+  "scrf_mismatch": 0,
+  "qc_flag_mismatch": 0,
+  "v2_nan_points": 0,
+  "v1_nan_points": 0,
+  "nan_position_mismatch": 0
+ },
+ "parity_vs_hdf5_cube": {
+  "tiles": 36,
+  "pixels": 36864,
+  "max_abs_diff": 0.0,
+  "mismatched_pixels": 0,
+  "nan_mismatch": 0,
+  "missing_cube": []
+ },
+ "dashboard_read_benchmark": {
+  "tile_id": "09ba2c1655da161e9e0e",
+  "rows": 1024,
+  "precomputed_read_s": 0.8,
+  "spectra_read_s": 3.449,
+  "on_the_fly_compute_s": 1.925,
+  "speedup": 6.72
+ },
+ "checks": {
+  "tiles == expected": {
+   "pass": true,
+   "value": 36
+  },
+  "quarantine == expected": {
+   "pass": true,
+   "value": 1
+  },
+  "spectra == tiles*1024": {
+   "pass": true,
+   "value": 36864
+  },
+  "spectra spectrum_id unique": {
+   "pass": true,
+   "value": "dupes=0"
+  },
+  "pixel_quality == tiles*1024": {
+   "pass": true,
+   "value": 36864
+  },
+  "pixel_quality spectrum_id unique": {
+   "pass": true,
+   "value": "dupes=0"
+  },
+  "pixel_decisions == tiles*1024": {
+   "pass": true,
+   "value": 36864
+  },
+  "pixel_decisions spectrum_id unique": {
+   "pass": true,
+   "value": "dupes=0"
+  },
+  "corrected_spectra == tiles*1024": {
+   "pass": true,
+   "value": 36864
+  },
+  "corrected_spectra spectrum_id unique": {
+   "pass": true,
+   "value": "dupes=0"
+  },
+  "tile_summary == tiles": {
+   "pass": true,
+   "value": 36
+  },
+  "tiles tile_id unique": {
+   "pass": true,
+   "value": ""
+  },
+  "every tile has npx*npy spectra": {
+   "pass": true,
+   "value": "incomplete=0"
+  },
+  "lineage: s3 version + drive id on every tile": {
+   "pass": true,
+   "value": {
+    "with_version": 36,
+    "with_drive": 36,
+    "sha_match": 36,
+    "configs": 1,
+    "parsers": 1
+   }
+  },
+  "lineage: Bronze sha256 == Phase 2 migration sha256": {
+   "pass": true,
+   "value": 36
+  },
+  "single config_id and parser_version": {
+   "pass": true,
+   "value": {
+    "with_version": 36,
+    "with_drive": 36,
+    "sha_match": 36,
+    "configs": 1,
+    "parsers": 1
+   }
+  },
+  "manifest confirmed: every object decoded/quarantined, sha256 == manifest": {
+   "pass": true,
+   "value": {
+    "manifest": 37,
+    "silver": 37,
+    "sha_mismatch": []
+   }
+  },
+  "all tables physically under s3://qsd-ftir-silver/_staging/silver_v2/ (Delta log listed at s3://)": {
+   "pass": true,
+   "value": {
+    "describe_detail": "dbfs:/Volumes/workspace/ftir_silver/staging/silver_v2/fixture36/spectra",
+    "physical": "s3://qsd-ftir-silver/_staging/silver_v2/fixture36/spectra",
+    "delta_log_commits_listed_at_s3": 1
+   }
+  },
+  "corrected result NULL wherever reference unavailable": {
+   "pass": true,
+   "value": [
+    {
+     "subtraction_status": "REFERENCE_UNAVAILABLE",
+     "n": 36864,
+     "non_null": 0
+    }
+   ]
+  },
+  "v1 parity: every v2 spectrum exists in published v1": {
+   "pass": true,
+   "value": {
+    "v2_rows": 36864,
+    "matched_in_v1": 36864,
+    "pixel_index_mismatch": 0,
+    "position_mismatch": 0,
+    "absorbance_mismatch": 0,
+    "scsm_mismatch": 0,
+    "scrf_mismatch": 0,
+    "qc_flag_mismatch": 0,
+    "v2_nan_points": 0,
+    "v1_nan_points": 0,
+    "nan_position_mismatch": 0
+   }
+  },
+  "v1 parity: positions, arrays (NaN-aware), flags identical": {
+   "pass": true,
+   "value": {
+    "v2_rows": 36864,
+    "matched_in_v1": 36864,
+    "pixel_index_mismatch": 0,
+    "position_mismatch": 0,
+    "absorbance_mismatch": 0,
+    "scsm_mismatch": 0,
+    "scrf_mismatch": 0,
+    "qc_flag_mismatch": 0,
+    "v2_nan_points": 0,
+    "v1_nan_points": 0,
+    "nan_position_mismatch": 0
+   }
+  },
+  "HDF5 cube parity: ScSm == sample/k exactly (flip verified)": {
+   "pass": true,
+   "value": {
+    "tiles": 36,
+    "pixels": 36864,
+    "max_abs_diff": 0.0,
+    "mismatched_pixels": 0,
+    "nan_mismatch": 0,
+    "missing_cube": []
+   }
+  }
+ },
+ "all_pass": true
+}

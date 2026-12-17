@@ -1,0 +1,173 @@
+{
+ "run_id": "8be8d476-e762-4c9c-b2e5-0e7ec20e090b",
+ "run_tag": "20261123T012247Z",
+ "label": "gold-v2-r4",
+ "gold_v2_version": "ftir_platform.gold_v2/1.0.0",
+ "rules_version": "gavin_rules@310f7e8/port-1",
+ "gavin_commit": "310f7e8389c59e3008a23f0c59a045132ab45bbf",
+ "counts": {
+  "particles": 92955,
+  "samples": 139,
+  "pixel_spectra": 36864,
+  "pixel_quality": 36864,
+  "preprocessed_spectra": 36864
+ },
+ "bundle": {
+  "run_id": "8be8d476-e762-4c9c-b2e5-0e7ec20e090b",
+  "run_tag": "20261123T012247Z",
+  "archive": "/Volumes/workspace/ftir_gold/dashboard/bundles/20261123T012247Z.tar",
+  "archive_sha256": "f01be21dfda393be376ec682cd16e438f114e7a0e168c2d7b3a3ac82becdd021",
+  "archive_bytes": 1425981440,
+  "files": 9635,
+  "bytes": 1403513569,
+  "gavin_commit": "310f7e8389c59e3008a23f0c59a045132ab45bbf",
+  "rules_version": "gavin_rules@310f7e8/port-1",
+  "gold_v2_version": "ftir_platform.gold_v2/1.0.0",
+  "written_at": "2026-11-23T01:34:38.246020+00:00"
+ },
+ "new_samples": [
+  {
+   "sample": "261005_RN0706-4_Snake_after_Boise_Owytee_Rep2",
+   "location": "Snake_after_Boise_and_Owyhee",
+   "basis": "NEW location; name from Bronze folder text (site RN0706-4), unconfirmed",
+   "particles": 1546,
+   "regions": 12,
+   "spectra": 1546,
+   "images": 36,
+   "prediction_tier": "preds_current(preds/)",
+   "prior_shift_verified": true
+  },
+  {
+   "sample": "261008_RN0706-5_Rep1",
+   "location": "RN0706-5",
+   "basis": "NEW location; site code only, name unknown, unconfirmed",
+   "particles": 209,
+   "regions": 12,
+   "spectra": 209,
+   "images": 36,
+   "prediction_tier": "preds_current(preds/)",
+   "prior_shift_verified": true
+  },
+  {
+   "sample": "261009_RN0706-11_Rep1",
+   "location": "Snake_after_Weiser",
+   "basis": "site RN0706-11 == RN070626-11 (Gavin locations_geo, verified)",
+   "particles": 1401,
+   "regions": 12,
+   "spectra": 1401,
+   "images": 36,
+   "prediction_tier": "preds_current(preds/)",
+   "prior_shift_verified": true
+  }
+ ],
+ "table_locations": {
+  "class_probabilities": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/885f297e-15f8-49c1-8498-a2205b7c48d7",
+  "history_population_qc": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/7e1941db-40e7-4662-9644-3bc90bea5802",
+  "history_silver_tiles": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/0a0546b7-74a8-4f46-ae7a-70d76a9b1f93",
+  "location_plastics": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/2f8f3edf-4390-412b-84de-9d2cec6cb3a8",
+  "locations": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/b79fb73a-e147-4dd9-898e-fd0fb2861ef0",
+  "particle_positions": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/65fed729-22e2-4e4f-9629-74a7818519c3",
+  "particle_spectra": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/7f57768f-e362-4b28-916b-9c8b7c298628",
+  "particles": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/c6dc3370-fd4f-46aa-9b22-41de0cdbcde1",
+  "pixel_quality": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/4e9aa92b-cf49-44ed-a645-e701a441a549",
+  "pixel_spectra": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/a87f835d-1924-4a67-b8a1-301d52aea633",
+  "polymer_composition": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/4c14f73a-7f32-4d69-a797-dd3ee76c153d",
+  "preprocessed_spectra": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/cae8c2d8-8278-42e6-8058-2ae947c09d28",
+  "region_registry": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/e37283a2-0b75-43d7-a2e2-68a0274f938a",
+  "rerun_candidates": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/60ac65da-0d39-424d-8c1d-e1847562a5fa",
+  "sample_plastics": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/98becea9-0023-431a-9e7f-282fe8633aad",
+  "sample_quality_outliers": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/9bc51017-9b8d-4794-a8e1-88d30edf6ff8",
+  "samples": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/dbdbbe35-f88a-4948-845b-c95173959e51",
+  "shape_breakdown": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/b37ff671-b7bc-4a9c-bb66-604a769dd9e2",
+  "source_lineage": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/59b79f38-c32b-4261-bfc0-0fcda3c6267a",
+  "spectrum_grids": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/97121f37-84e8-4eec-a37b-19cb465fff58",
+  "subtraction_status": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/d634c6cf-7859-4aa7-b9ca-e1579a71e03b",
+  "tile_quality": "s3://qsd-ftir-gold/delta/__unitystorage/schemas/dc34081f-8b49-4c19-aa8e-65079431bc01/tables/bcfb1204-5043-45af-b540-7a2ccf7a14c6"
+ },
+ "timings": {
+  "release_load_s": 13.73,
+  "bronze_rules_s": 465.7,
+  "assemble_s": 3.26,
+  "gavin_tables_s": 79.68,
+  "enhancement_tables_s": 73.48,
+  "bundle_s": 75.19
+ },
+ "environment": {
+  "numpy": "2.1.3",
+  "pandas": "2.2.3",
+  "scipy": "1.15.1",
+  "PIL": "11.1.0",
+  "yaml": "6.0.3",
+  "pyarrow": "19.0.1"
+ },
+ "checks": {
+  "release snapshot: commit pinned": {
+   "pass": true,
+   "value": "310f7e8389c59e3008a23f0c59a045132ab45bbf"
+  },
+  "release snapshot: archive SHA-256 matches manifest": {
+   "pass": true,
+   "value": "bf150684b205db49"
+  },
+  "release snapshot: every one of the manifest files present with matching SHA-256": {
+   "pass": true,
+   "value": {
+    "files": 9513,
+    "mismatch_or_missing": []
+   }
+  },
+  "Gavin release particles carried verbatim (rows, keys, values)": {
+   "pass": true,
+   "value": 89799
+  },
+  "new sample 261005_RN0706-4_Snake_after_Boise_Owytee_Rep2: every prediction row -> one particle": {
+   "pass": true,
+   "value": {
+    "particles": 1546,
+    "prediction_rows": 1546,
+    "location": "Snake_after_Boise_and_Owyhee"
+   }
+  },
+  "new sample 261008_RN0706-5_Rep1: every prediction row -> one particle": {
+   "pass": true,
+   "value": {
+    "particles": 209,
+    "prediction_rows": 209,
+    "location": "RN0706-5"
+   }
+  },
+  "new sample 261009_RN0706-11_Rep1: every prediction row -> one particle": {
+   "pass": true,
+   "value": {
+    "particles": 1401,
+    "prediction_rows": 1401,
+    "location": "Snake_after_Weiser"
+   }
+  },
+  "bundle archive written intact": {
+   "pass": true,
+   "value": "f01be21dfda393be"
+  },
+  "all Gold tables stored under s3://qsd-ftir-gold/delta/": {
+   "pass": true,
+   "value": {
+    "tables": 22
+   }
+  },
+  "pixel tables complete (36 tiles x 1024)": {
+   "pass": true,
+   "value": {
+    "particles": 92955,
+    "samples": 139,
+    "pixel_spectra": 36864,
+    "pixel_quality": 36864,
+    "preprocessed_spectra": 36864
+   }
+  },
+  "bundle particles == Gold particles": {
+   "pass": true,
+   "value": 92955
+  }
+ },
+ "all_pass": true
+}

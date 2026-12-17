@@ -1,0 +1,56 @@
+# ---- Credentials & secrets (NEVER commit) ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*credentials*.json
+client_secret*.json
+token*.json
+service_account*.json
+config/secrets/*
+!config/secrets/.gitkeep
+.aws/
+.databrickscfg
+*.tfstate
+*.tfstate.*
+
+# ---- Lab data (lives in S3, not Git) ----
+data/*
+!data/.gitkeep
+*.spa
+*.spc
+*.jdx
+*.dx
+*.0
+*.1
+*.2
+
+# ---- Python ----
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# ---- Databricks / IDE / OS ----
+.databricks/
+.vscode/settings.local.json
+.DS_Store
+*.log
+
+# Phase 6A: real lab data used for demos stays local
+dashboard/demo_samples/real_*
+dashboard/demo_samples/REAL_*
+
+# ---- Large migration inventories / manifests (kept locally and in S3; too big for Git) ----
+reports/google_drive_inventory.csv
+reports/s3_migration_report*.csv
+reports/riverbed_migration/**/google_drive_inventory.csv
+reports/riverbed_migration/**/destination_inventory.jsonl
+reports/riverbed_migration/**/migration_manifest.csv
+reports/riverbed_migration/**/s3_migration_report.csv
